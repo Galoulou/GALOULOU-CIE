@@ -1,1 +1,308 @@
 
+:root {
+  --red: #c62828;
+  --dark: #172033;
+  --gray: #687386;
+  --paper: #f5f5f2;
+  --white: #ffffff;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: var(--paper);
+  color: var(--dark);
+  font-family: Arial, sans-serif;
+}
+
+.masthead {
+  background: white;
+  text-align: center;
+  padding: 28px 15px;
+  border-bottom: 4px solid var(--dark);
+}
+
+.edition {
+  font-size: 11px;
+  letter-spacing: 3px;
+  font-weight: bold;
+  color: var(--gray);
+}
+
+.masthead h1 {
+  font-family: Georgia, serif;
+  font-size: clamp(35px, 7vw, 65px);
+  letter-spacing: -2px;
+  margin: 12px 0;
+}
+
+.masthead h1 span,
+footer h2 span {
+  color: var(--red);
+}
+
+.slogan {
+  font-size: 11px;
+  font-weight: bold;
+  letter-spacing: 3px;
+}
+
+.date {
+  margin-top: 17px;
+  color: var(--gray);
+  font-size: 12px;
+}
+
+.navigation {
+  background: var(--dark);
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 5px;
+  padding: 12px;
+}
+
+.nav-btn {
+  border: none;
+  background: transparent;
+  color: white;
+  padding: 11px 18px;
+  border-radius: 5px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.nav-btn:hover,
+.nav-btn.active {
+  background: var(--red);
+}
+
+.container {
+  max-width: 1100px;
+  margin: 35px auto;
+  padding: 0 20px;
+}
+
+.welcome {
+  background: var(--dark);
+  color: white;
+  border-radius: 12px;
+  padding: 35px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  margin-bottom: 40px;
+}
+
+.eyebrow {
+  color: var(--red);
+  font-size: 11px;
+  font-weight: bold;
+  letter-spacing: 2px;
+}
+
+.welcome .eyebrow {
+  color: #ffaaaa;
+}
+
+.welcome h2 {
+  font-family: Georgia, serif;
+  font-size: clamp(28px, 5vw, 42px);
+  margin: 12px 0;
+}
+
+.welcome p {
+  color: #d3d9e4;
+  line-height: 1.6;
+}
+
+.welcome-icon {
+  font-size: 75px;
+}
+
+.section-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border-left: 5px solid var(--red);
+  padding-left: 13px;
+  margin-bottom: 20px;
+  gap: 10px;
+}
+
+.section-heading h2,
+.about h2 {
+  font-family: Georgia, serif;
+  margin: 0;
+  font-size: 28px;
+}
+
+.section-heading span {
+  font-size: 10px;
+  color: var(--gray);
+  letter-spacing: 1px;
+}
+
+.search {
+  width: 100%;
+  border: 1px solid #d5d9df;
+  border-radius: 8px;
+  padding: 15px;
+  font-size: 15px;
+  margin-bottom: 25px;
+  outline-color: var(--red);
+}
+
+.articles {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 22px;
+}
+
+.article-card {
+  background: white;
+  border: 1px solid #e6e6e6;
+  border-radius: 10px;
+  overflow: hidden;
+  transition: .2s;
+}
+
+.article-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 25px #17203318;
+}
+
+.article-image {
+  height: 155px;
+  display: grid;
+  place-items: center;
+  font-size: 65px;
+}
+
+.ukraine { background: #dce8f4; }
+.storm { background: #dce6e9; }
+.newyear { background: #f2e3e3; }
+
+.article-content {
+  padding: 20px;
+}
+
+.category {
+  color: var(--red);
+  font-size: 11px;
+  font-weight: bold;
+  letter-spacing: 1px;
+}
+
+.article-content h3 {
+  font-family: Georgia, serif;
+  font-size: 23px;
+  margin: 12px 0;
+}
+
+.article-content p {
+  color: var(--gray);
+  line-height: 1.6;
+  font-size: 14px;
+}
+
+.read-btn,
+.close-btn {
+  background: var(--dark);
+  color: white;
+  border: none;
+  padding: 11px 15px;
+  border-radius: 5px;
+  cursor: pointer;
+  font-weight: bold;
+  margin-top: 8px;
+}
+
+.read-btn:hover,
+.close-btn:hover {
+  background: var(--red);
+}
+
+.article-detail {
+  display: none;
+  background: white;
+  padding: 28px;
+  border-radius: 10px;
+  margin-top: 25px;
+  line-height: 1.8;
+}
+
+.article-detail.open {
+  display: block;
+}
+
+.article-detail h2 {
+  font-family: Georgia, serif;
+  font-size: 30px;
+}
+
+.article-detail p {
+  color: #4c5668;
+}
+
+.about {
+  margin-top: 55px;
+  padding: 25px;
+  border-top: 1px solid #ddd;
+  line-height: 1.8;
+}
+
+.about h2 {
+  margin: 12px 0;
+}
+
+.about p {
+  color: var(--gray);
+}
+
+.empty {
+  display: none;
+  color: var(--gray);
+}
+
+footer {
+  background: var(--dark);
+  color: white;
+  text-align: center;
+  padding: 30px 15px;
+  margin-top: 55px;
+}
+
+footer h2 {
+  font-family: Georgia, serif;
+}
+
+footer p,
+footer small {
+  color: #c5ccda;
+  font-size: 12px;
+}
+
+@media (max-width: 600px) {
+  .welcome {
+    padding: 25px;
+  }
+
+  .welcome-icon {
+    display: none;
+  }
+
+  .section-heading span {
+    display: none;
+  }
+
+  .nav-btn {
+    padding: 10px;
+    font-size: 12px;
+  }
+}
+
