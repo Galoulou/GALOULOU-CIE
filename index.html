@@ -4,92 +4,55 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="GALOULOU & CIE : l'actualité expliquée simplement.">
-  <title>GALOULOU & CIE — Le journal</title>
+  <title>GALOULOU & CIE</title>
   <link rel="stylesheet" href="style.css">
   <script src="script.js" defer></script>
 </head>
 <body>
 
-<header class="masthead">
-  <p class="edition">LE PETIT JOURNAL SCOLAIRE</p>
+<header class="header">
+  <p class="edition">LE JOURNAL</p>
   <h1>GALOULOU <span>& CIE</span></h1>
   <p class="slogan">L'ACTUALITÉ AVANT TOUT LE MONDE</p>
-  <div class="date" id="date">ÉDITION DU JOUR</div>
+  <div id="date"></div>
 </header>
 
-<nav class="navigation">
-  <button class="nav-btn active" data-filter="Tous">Accueil</button>
-  <button class="nav-btn" data-filter="Monde">Monde</button>
-  <button class="nav-btn" data-filter="France">France</button>
-  <button class="nav-btn" data-filter="Société">Société</button>
+<nav>
+  <button class="active" data-category="Tous">Accueil</button>
+  <button data-category="Monde">Monde</button>
+  <button data-category="France">France</button>
+  <button data-category="Société">Société</button>
+  <button data-category="Sport">Sport</button>
 </nav>
 
 <main class="container">
 
   <section class="welcome">
     <div>
-      <span class="eyebrow">BIENVENUE DANS NOTRE JOURNAL</span>
-      <h2>L'information, simplement.</h2>
-      <p>Les actualités importantes, expliquées avec des mots simples.</p>
+      <span class="tag">BIENVENUE</span>
+      <h2>Bienvenue dans notre journal.</h2>
+      <p>Découvrez notre sélection d'actualités.</p>
     </div>
-    <div class="welcome-icon">🗞️</div>
+    <div class="welcome-icon">📰</div>
   </section>
 
-  <section class="news-section">
-    <div class="section-heading">
-      <h2>À la une</h2>
-      <span>LES DERNIÈRES ACTUALITÉS</span>
-    </div>
+  <div class="section-title">
+    <h2>Nos articles</h2>
+    <span>ÉDITION DU JOUR</span>
+  </div>
 
-    <input id="search" class="search"
-      type="search" placeholder="🔎 Rechercher un article...">
+  <input id="search" type="search" placeholder="Rechercher un article...">
 
-    <div class="articles" id="articles">
-
-      <article class="article-card" data-category="Monde">
-        <div class="article-image ukraine">🌍</div>
-        <div class="article-content">
-          <span class="category">MONDE · CONFLIT</span>
-          <h3>Ukraine : une guerre qui dure</h3>
-          <p>Depuis février 2022, la guerre entre la Russie et l'Ukraine continue.</p>
-          <button class="read-btn" data-article="ukraine">Lire l'article →</button>
-        </div>
-      </article>
-
-      <article class="article-card" data-category="France">
-        <div class="article-image storm">🌧️</div>
-        <div class="article-content">
-          <span class="category">FRANCE · MÉTÉO</span>
-          <h3>La tempête Éric approche</h3>
-          <p>De fortes rafales de vent et des pluies sont annoncées pour le 1er janvier.</p>
-          <button class="read-btn" data-article="eric">Lire l'article →</button>
-        </div>
-      </article>
-
-      <article class="article-card" data-category="Société">
-        <div class="article-image newyear">🎆</div>
-        <div class="article-content">
-          <span class="category">SOCIÉTÉ · NOUVEL AN</span>
-          <h3>Un réveillon sous surveillance</h3>
-          <p>Les forces de l'ordre seront mobilisées pour sécuriser les festivités.</p>
-          <button class="read-btn" data-article="reveillon">Lire l'article →</button>
-        </div>
-      </article>
-
-    </div>
-    <p id="empty" class="empty">Aucun article trouvé.</p>
+  <section id="articles" class="articles">
+    <!-- Ajoute tes propres articles ici -->
   </section>
 
-  <section id="article-detail" class="article-detail">
-    <button id="close-article" class="close-btn">← Retour aux articles</button>
-    <div id="detail-content"></div>
-  </section>
+  <p id="empty">Aucun article dans cette catégorie pour le moment.</p>
 
   <section class="about">
-    <span class="eyebrow">QUI SOMMES-NOUS ?</span>
-    <h2>Le mot de la rédaction</h2>
-    <p>GALOULOU & CIE est un petit journal réalisé dans le cadre d'un cours de français. Notre objectif : présenter l'actualité de façon claire, simple et agréable à lire.</p>
+    <span class="tag">À PROPOS</span>
+    <h2>GALOULOU & CIE</h2>
+    <p>Un journal réalisé dans le cadre d'un cours de français.</p>
   </section>
 
 </main>
@@ -97,7 +60,7 @@
 <footer>
   <h2>GALOULOU <span>& CIE</span></h2>
   <p>L'ACTUALITÉ AVANT TOUT LE MONDE</p>
-  <small>Un journal scolaire · Édition spéciale du 31 décembre 2026</small>
+  <small>Journal scolaire</small>
 </footer>
 
 </body>
